@@ -25,7 +25,7 @@ function Header() {
             <h1 className="text-3xl md:text-4xl font-extrabold leading-tight">
               Stored Potential
             </h1>
-            <p className="text-base md:text-lg text-[#2C2E3A] max-w-md">
+            <p className="text-base md:text-lg text-[#2C2E3A] max-w-xl">
               I write my thoughts on the energy transition and interesting things on all things batteries and EV charging.
             </p>
           </div>
