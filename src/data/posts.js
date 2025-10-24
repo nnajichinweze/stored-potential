@@ -1,6 +1,93 @@
 // src/data/posts.js
 export const posts = [
   {
+  slug: "sonderborg-innovation-and-charm",
+  title: "🌿 Sonderborg: Denmark's Hidden Gem of Green Innovation",
+  summary:
+    "Beyond its postcard-perfect harbor, Sonderborg is quietly leading the charge in sustainability, refrigeration tech, and energy innovation. Here's why this little city deserves a big spotlight.",
+  content: `
+### 🌿 Sonderborg: Denmark's Hidden Gem of Green Innovation
+
+I’ve spent the better part of the 2 years and half in Sonderborg, and if I’m being honest — it’s the kind of place that grows on you. Not just because of the charming harbor or the stunning view of Als Sound, but because of what it **represents**: a living lab for green innovation.
+
+At first glance, Sonderborg looks like a sleepy town with pastel houses and an occasional ferry. But under that cozy exterior lies a beating heart of engineering, sustainability, and regional ambition.
+
+---
+
+### 🏡 ProjectZero: A Whole Municipality Goes Green
+
+The crown jewel of Sonderborg’s green identity is **ProjectZero** — the city’s plan to become **carbon neutral by 2029**. It’s not a marketing gimmick; it’s a full-scale transformation involving homes, businesses, schools, and local policy.
+
+Some standout features:
+- Citizens receive **energy audits** and incentives to retrofit homes
+- Local heat is managed through **district heating powered by biomass and solar**
+- **Electrification and energy savings** are built into urban planning
+
+This project has turned Sonderborg into a case study for smart cities worldwide. It also means that, as a resident, you’re **surrounded by sustainability** — not just as a buzzword, but as a lifestyle.
+
+---
+
+### ❄️ AGRAMKOW: Innovation in Refrigeration and HVAC
+
+Tucked away in a quiet business park is **AGRAMKOW**, a global leader in **sustainable filling systems** for refrigeration and air conditioning. Their solutions are used by companies like Bosch and Midea to safely handle refrigerants during manufacturing.
+
+Why it matters:
+- Focus on **low-GWP refrigerants** aligns with global climate goals
+- Builds **automation and traceability** into HVAC production lines
+- Contributes to Sonderborg’s identity as a hub for clean tech manufacturing
+
+---
+
+### 🧪 OJ Electronics: Smart Controls with a Global Reach
+
+OJ Electronics might not be a household name, but if you’ve ever used **floor heating** or a **smart HVAC system**, there’s a good chance they were involved. Based in Sonderborg, they design advanced control systems for indoor climate regulation.
+
+Their impact:
+- Focus on **intelligent energy use**
+- Supplies controls for **commercial and residential HVAC systems**
+- Works with global partners across Europe, North America, and Asia
+
+---
+
+### 🧭 Living Here as an Engineer
+
+One of the underrated joys of living in Sonderborg is that you’re **never far from the innovation**. It’s a place where you can meet a technician from LINAK on the bus, attend a ProjectZero workshop downtown, and still walk home along a fjord.
+
+The city is also:
+- Home to the **University of Southern Denmark (SDU)**, which fuels local talent and research
+- Small enough to feel personal, but large enough to host serious industry
+- Embedded in **Southern Jutland’s manufacturing corridor**, giving access to production and prototyping partners
+
+---
+
+### 🏖️ Don’t Forget the Charm
+
+Outside of the labs and factories, Sonderborg is **genuinely beautiful**. The harbor is alive in summer, the forest trails on Als island are pristine, and the historic castle still stands proudly at the center of town.
+
+Some favorites:
+- **Dybbøl Mill** — a historic windmill turned museum
+- **Alssund Path** — great for cycling, with views that reset your soul
+- **Sonderborg Castle** — one of the most well-kept in Denmark
+
+---
+
+### 🔚 Final Thoughts
+
+Sonderborg isn’t just a place I studied in — it’s a place I’ve come to admire. Its scale makes it approachable, but its vision makes it **bold**. From heat pumps to hydrogen, from smart HVAC to energy-positive buildings — it’s all here, just quieter.
+
+So next time you think innovation only lives in Copenhagen or Silicon Valley, spare a thought for Sonderborg. It might just surprise you.
+
+---
+
+*Know a local company doing cool stuff? Let’s talk. I’m always curious.*
+  `,
+  author: "Thankgod Nnaji",
+  date: "2025-06-24",
+  tags: ["sonderborg", "hvac", "denmark", "energy", "companies"],
+  category: "Local Insights"
+},
+
+  {
   slug: "energinet-lessons-green-engineer",
   title: " Energinet Is Weirdly Useful: What a Green Engineer Can Actually Learn",
   summary:
@@ -77,7 +164,7 @@ Watch their eyes glaze over. Then bask in your glorious, nerdy solitude.
 Check it out: [Energinet.dk](https://www.energinet.dk/) | [Energi Data Service](https://www.energidataservice.dk/)  
 Welcome to the wormhole, friend.`,
   author: "Thankgod Nnaji",
-  date: "2025-08-04",
+  date: "2024-08-04",
   tags: ["energinet", "green energy", "data", "grid"],
   category: "Energy Systems"
 },
@@ -137,7 +224,7 @@ Got any channels I missed? DM me — I’m always looking for my next media obse
 Thankgod
 `,
   author: "Thankgod Nnaji",
-  date: "2025-08-05",
+  date: "2024-10-05",
   tags: ["batteries", "learning", "media"],
   category: "Learning",
 },
@@ -205,7 +292,7 @@ I found that once I stopped thinking of it as a pure math tool and started think
 
 Kalman Filters are one of those tools that feel mysterious until you need them. For me, batteries made the case. I hope sharing this reflection demystifies it just a bit for you too.`,
   author: "Thankgod Nnaji",
-  date: "2025-08-04",
+  date: "2025-05-04",
   tags: ["kalman filter", "battery", "state estimation", "SoC", "modeling"],
   category: "Battery Modeling"
 },
@@ -381,7 +468,7 @@ And if you’re building tech for the energy transition?
 
 Start here. Understand the system you’re trying to change.`,
   author: "Thankgod Nnaji",
-  date: "2025-08-06",
+  date: "2025-09-06",
   tags: ["energy market", "energinet", "pricing", "danish grid", "power system"],
   category: "Energy Systems"
 },
@@ -472,7 +559,7 @@ In my case, I started with blocks and ended up writing my own.
 
 And that shift? It taught me more than any tutorial ever could.`,
   author: "Thankgod Nnaji",
-  date: "2025-08-06",
+  date: "2025-04-06",
   tags: ["battery modeling", "simulink", "python", "kalman filter", "rc model"],
   category: "Battery Systems"
 },
@@ -545,7 +632,7 @@ So yes — I sailed on Ellen.
 And it was magnificent.
 `,
   author: "Thankgod Nnaji",
-  date: "2025-08-06",
+  date: "2025-02-06",
   tags: ["ellen ferry", "second-life battery", "electric ferry", "thesis", "maritime"],
   category: "Reflections"
 },
@@ -646,7 +733,7 @@ And if you’re building something new? Ask yourself early:
 Because power electronics isn’t just about voltage levels — it’s about what your system is allowed to become.
   `,
   author: "Thankgod Nnaji",
-  date: "2025-08-07",
+  date: "2025-10-07",
   tags: ["battery chargers", "power electronics", "topologies", "V2G", "BESS"],
   category: "Power Electronics"
 },
@@ -756,7 +843,7 @@ And if you’re reading this because you're curious — consider this your sign.
 
 `,
   author: "Thankgod Nnaji",
-  date: "2025-08-08",
+  date: "2024-12-20",
   tags: ["battery career", "electrical engineering", "bms", "energy storage", "jobs"],
   category: "Careers"
 },
@@ -848,7 +935,7 @@ Welcome to the age of the technical generalist.
 
 `,
   author: "Thankgod Nnaji",
-  date: "2025-08-08",
+  date: "2025-03-27",
   tags: ["data analysis", "finance", "project management", "renewables", "engineering career"],
   category: "Careers"
 },
@@ -949,7 +1036,7 @@ But if you're modeling second-life batteries or trying to catch subtle failure m
 And for me? They added just the right amount of complexity and wonder to my thesis journey.
 `,
   author: "Thankgod Nnaji",
-  date: "2025-08-09",
+  date: "2025-05-15",
   tags: ["battery diagnosis", "GAF", "MTF", "time series", "Henrik", "image encoding", "machine learning"],
   category: "Battery AI"
 },
@@ -1045,7 +1132,7 @@ There’s more going on up here than most people realize — and I’m glad to b
 *Know more cool companies? Ping me — I’m always looking to learn and connect.*  
 `,
   author: "Thankgod Nnaji",
-  date: "2025-08-10",
+  date: "2025-09-10",
   tags: ["denmark", "startups", "energy innovation", "charging", "drones"],
   category: "Innovation"
 },
